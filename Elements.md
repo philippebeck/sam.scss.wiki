@@ -1,4 +1,4 @@
-# I - Navbar
+# II - Navbar
 
 The navbar class is characterized by a peculiarity: its adaptation to the different screen sizes always leaves a direct visibility on the items listed.
 That is to say, it is not necessary to press a button to discover the contents of the navbar: it is always present ...
@@ -17,7 +17,7 @@ The navbar class can be associated with one of the 7 basic colors.
 This feature is hidden for resolutions below 1024px.
 The navbar class can be combined with the micro-library "Jim" if necessary.
 
-# II - Button
+# III - Button
 
 The classes btn are 2 in number:
 
@@ -37,7 +37,7 @@ The class btn complements on an element using:
 
 This allows to obtain a range of buttons without limit ...
 
-# III - Form
+# IV - Form
 
 Forms are managed without class, only by tag rules.
 They are responsive & change the positioning of the labels according to the type of screen
