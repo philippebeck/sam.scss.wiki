@@ -89,12 +89,12 @@ In addition, a type of option specific to flex layout is available:
 * `flexible` => defines itself on a child element to modify its dimensions
 
 Nine flexible classes are available:
-1. `<div class = "flexible-auto"> Flex = 1 1 auto </ div>`
-2. `<div class = "flexible-grow"> flex = 1 0 auto </ div>`
-3. `<div class = "flexible-shrink"> Flex = 0 1 auto </ div>`
-4. `<div class = "flexible-none"> flex = 0 0 auto </ div>`
-5. `<div class = "flexible-double"> Flex = 2 0 auto </ div>`
-6. `<div class = "flexible-half"> Flex = 0 2 auto </ div>`
-7. `<div class = "flex-third"> Flex = 0 3 auto </ div>`
-8. `<div class = "flexible-quarter"> Flex = 0 4 auto </ div>`
-9. `<div class = "flex-all"> Flex = 1 1 100% </ div>`
+1. `<div class="flexible-auto"> Flex = 1 1 auto </div>`
+2. `<div class="flexible-grow"> flex = 1 0 auto </div>`
+3. `<div class="flexible-shrink"> Flex = 0 1 auto </div>`
+4. `<div class="flexible-none"> flex = 0 0 auto </div>`
+5. `<div class="flexible-double"> Flex = 2 0 auto </div>`
+6. `<div class="flexible-half"> Flex = 0 2 auto </div>`
+7. `<div class="flex-third"> Flex = 0 3 auto </div>`
+8. `<div class="flexible-quarter"> Flex = 0 4 auto </div>`
+9. `<div class="flex-all"> Flex = 1 1 100% </div>`
